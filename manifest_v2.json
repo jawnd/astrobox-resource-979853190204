@@ -1,0 +1,77 @@
+{
+  "item": {
+    "id": "979853190204",
+    "restype": "watchface",
+    "name": "Ax1s-UI 明日香",
+    "description": "本表盘售价3元。\nAx1s-UI 系列明日香动态表盘，采用纸质印刷海报视觉风格。针对跑道屏、竖屏与方屏三种比例独立重绘构图，完整支持亮屏动态与高对比息屏显示，适配小米手环 9/10/11、9/10 Pro 及 Redmi Watch 5/6。",
+    "preview": [
+      "media/detail_01_devices_3x2.webp",
+      "media/detail_02_aod_3x2.webp",
+      "media/detail_03_disclaimer_3x2.webp"
+    ],
+    "icon": "media/logo_1x1.webp",
+    "cover": "media/cover_asuka_final_3x2.webp",
+    "author": [
+      {
+        "name": "jawnd",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/明日香_RedmiWatch5_979853190204.bin",
+      "versionCode": 65536
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/明日香_RedmiWatch5_979853190204.bin",
+      "versionCode": 65536
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/明日香_RedmiWatch6_979853190204.bin",
+      "versionCode": 65536
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/明日香_小米手环10_979853190204.bin",
+      "versionCode": 65536
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/明日香_小米手环10_979853190204.bin",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/明日香_小米手环10Pro_979853190204.bin",
+      "versionCode": 65536
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/明日香_小米手环11_979853190204.bin",
+      "versionCode": 65536
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/明日香_小米手环11_979853190204.bin",
+      "versionCode": 65536
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/明日香_小米手环9_979853190204.bin",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/明日香_小米手环9Pro_979853190204.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
